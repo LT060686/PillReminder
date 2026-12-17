@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Таблетки</string>
+    <string name="channel_name">Напоминания о таблетках</string>
+    <string name="channel_desc">Уведомления о времени приёма лекарств</string>
+
+    <string name="notif_title">💊 Время принять: %1$s</string>
+    <string name="notif_default_text">Не забудьте принять лекарство</string>
+    <string name="action_taken">Принял</string>
+    <string name="action_snooze">Через 10 мин</string>
+
+    <string name="add">+ Добавить лекарство</string>
+    <string name="empty">Пока нет напоминаний.\n\nНажмите «Добавить лекарство» внизу.</string>
+    <string name="hint">Нажмите на запись, чтобы изменить. Удерживайте, чтобы удалить.</string>
+
+    <string name="dialog_add">Новое напоминание</string>
+    <string name="dialog_edit">Изменить напоминание</string>
+    <string name="hint_name">Название (например, Витамин D)</string>
+    <string name="hint_dose">Дозировка (например, 1 таблетка после еды)</string>
+    <string name="time_button">Время приёма: %1$s</string>
+    <string name="save">Сохранить</string>
+    <string name="cancel">Отмена</string>
+    <string name="error_name">Введите название</string>
+    <string name="saved_toast">Напомню каждый день в %1$s</string>
+
+    <string name="delete">Удалить</string>
+    <string name="delete_title">Удалить «%1$s»?</string>
+    <string name="delete_message">Напоминание больше не будет приходить.</string>
+
+    <string name="take">Принял</string>
+    <string name="status_off">Выключено</string>
+    <string name="status_taken">✓ Принято сегодня в %1$s</string>
+    <string name="status_due">Пора принять!</string>
+    <string name="status_waiting">Сегодня ещё впереди</string>
+
+    <string name="banner_notifications">⚠ Уведомления выключены — напоминания не придут. Нажмите, чтобы включить.</string>
+    <string name="banner_exact">⚠ Нет разрешения на точные будильники. Нажмите, чтобы разрешить.</string>
+</resources>
